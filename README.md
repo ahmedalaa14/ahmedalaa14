@@ -1,15 +1,11 @@
   <h1 align="center"> Hey, it's Ahmed Alaa! <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="30" height="30"></img> </h1>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ahmedalaa14&label=Profile%20views&color=0e75b6&style=flat" alt="ahmedalaa14" /> </p>
-<h3 align="center">  DevOps Engineer  </h3>
+<h3 align="center">  DevOps and Cloud Engineer  </h3>
 
-- 🚀 **Currently Exploring:** DevOps | Cloud Computing 
-- 💼 **Professional Experience:**
-   - Software Engineer @ **DataCurve**
-   - DevOps Engineer Intern @ **Banque Misr**
-   - DevOps Engineer Intern @ **Souhoola**
-   -  IT Intern @ **CIB**
-- 🔧 **Focus:** **Automating infrastructure, optimizing deployments, and ensuring seamless operations**.
-- 🎓 **Certifications:**
+- **Professional Experience:**
+   - [Resume](https://drive.google.com/file/d/1pevX0_PEWl_uNppwVZfx24Wvs72lZG8F/view?usp=sharing)
+- **Focus:** **Automating infrastructure, optimizing deployments, and ensuring seamless operations**.
+- **Certifications:**
   - **AWS Cloud Practitioner**.
   - **Oracle Cloud Infrastructure**.
 - 📫 **Get in Touch:**  **workahmeedalaa@gmail.com** 

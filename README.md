@@ -3,7 +3,7 @@
 <h3 align="center">  DevOps and Cloud Engineer  </h3>
 
 - **Professional Experience:**
-   - [Resume](https://drive.google.com/file/d/1pevX0_PEWl_uNppwVZfx24Wvs72lZG8F/view?usp=sharing)
+   - [Resume](https://drive.google.com/file/d/1wAXA9AqRHwQDAfo6fVc9hgQvRp0kh36D/view?usp=sharing)
 - **Focus:** **Automating infrastructure, optimizing deployments, and ensuring seamless operations**.
 - **Certifications:**
   - **AWS Cloud Practitioner**.

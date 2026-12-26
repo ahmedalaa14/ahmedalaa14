@@ -1,23 +1,12 @@
-  <h1 align="center"> Hey, it's Ahmed Alaa! <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="30" height="30"></img> </h1>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ahmedalaa14&label=Profile%20views&color=0e75b6&style=flat" alt="ahmedalaa14" /> </p>
-<h3 align="center">  DevOps and Cloud Engineer  </h3>
+<div align="center">
 
-- **Professional Experience:**
-   - [Resume](https://drive.google.com/file/d/1wAXA9AqRHwQDAfo6fVc9hgQvRp0kh36D/view?usp=sharing)
-- **Focus:** **Automating infrastructure, optimizing deployments, and ensuring seamless operations**.
-- **Certifications:**
-  - **AWS Cloud Practitioner**.
-  - **Oracle Cloud Infrastructure**.
-- 📫 **Get in Touch:**  **workahmeedalaa@gmail.com** 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/ahmeed-alaa/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/ahmeed-alaa/" height="30" width="40" /></a>
+<p align="center"><a href="./assets/terminal.svg"><img src="./assets/terminal.svg" width="100%" alt="Ahmed Alaa DevOps Zsh Terminal" /></a></p>
 
-</p>
+<p align="center"><a href="https://drive.google.com/file/d/1Yv76Zw9F51GTyHR9MIEbpy-Bh_4SRbrg/view"><img src="https://img.shields.io/badge/Resume-PDF-0d1117?style=for-the-badge&logo=googledrive&logoColor=38bdf8" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/ahmeed-alaa/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=38bdf8" /></a>&nbsp;&nbsp;<a href="mailto:workahmeedalaa@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=34d399" /></a></p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=aws,azure,gcp,bash,py,js,nodejs,go,linux,redhat,gitlab,git,github,nginx,obsidian,mysql,mongodb,postgres,docker,kubernetes,openshift,jenkins,githubactions,ansible,terraform,prometheus,grafana&perline=11" />
-  </a>
-</p>
+**Projects:** [Complete-CI-CD](https://github.com/ahmedalaa14/Complete-CI-CD) · [DevSecOps-Project](https://github.com/ahmedalaa14/DevSecOps-Project) · [Azure-DevOps](https://github.com/ahmedalaa14/Azure-DevOps) · [GKE-Infra](https://github.com/ahmedalaa14/GKE-Infra) · [DevOps-Pipeline-PHP](https://github.com/ahmedalaa14/DevOps-Pipeline-PHP)  
+**Certifications:** [AWS Cloud Practitioner](https://www.credly.com/badges/5d8bfddb-0757-44a5-b441-7dcdb3579cef/public_url) · [OCI Foundations](https://catalog-education.oracle.com/ords/certview/sharebadge?id=1E285CC27165135F44EF222AD58F5F6F9500FE8A4F76D959467A50583D4FAF2A)
+
+<p align="center"><img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,openshift,terraform,ansible,jenkins,githubactions,gitlab,prometheus,grafana,linux,redhat,bash,py,go,js,nodejs,git,github,nginx,mysql,postgres,mongodb&perline=13" alt="Tech Stack" /></p>
+
+</div>
